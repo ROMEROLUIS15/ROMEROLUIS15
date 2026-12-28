@@ -62,6 +62,24 @@ Multi-tenant SaaS platform for service businesses, with AI-powered appointment m
 
 ---
 
+## Voice Call Agent
+
+Real-time bilingual voice agent (Spanish and English) that talks with the caller and books appointments in Cronix through a signed API.
+
+[Repository](https://github.com/ROMEROLUIS15/voice-call-agent)
+
+### Highlights
+
+- Design rule: the model understands and phrases; code owns the facts and every write. Nothing is booked until the caller hears the full read-back and confirms it.
+- Real-time speech pipeline (speech-to-text → LLM → text-to-speech) on Pipecat, with the conversation modeled as a Pipecat Flows graph: each step gives the model one task and only its functions.
+- Two call entries, both built and tested: phone line (Twilio Media Streams) and WhatsApp (WebRTC). They are not open to the public yet: WhatsApp waits for Meta's verification and the phone line for a Venezuelan number.
+- Model evals in CI: 44 cases repeated three times and scored by an LLM judge. Inventing nothing and making no unrequested writes must stay at 1.00.
+- Measured on practice calls: p90 response time cut from 5.8 to 3.1 s, first model token in 391 ms (p50), about 0.06 USD per two-minute call without telephony.
+
+**Stack:** Python 3.12 · FastAPI · Pipecat · Pipecat Flows · Deepgram Flux and Aura-2 · DeepSeek (OpenRouter) · Twilio · WebRTC · Sentry · pytest
+
+---
+
 ## Portfolio RAG Assistant
 
 Bilingual assistant on my portfolio that answers questions about my work with verifiable sources.
