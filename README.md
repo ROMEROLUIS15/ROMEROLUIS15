@@ -100,7 +100,7 @@ Bilingual assistant on my portfolio that answers questions about my work with ve
 
 Product and manufacturer discovery API: relevance ranking, faceted filtering, autocomplete and query suggestions. **Public repository with live API docs — the technical challenge that got me hired.**
 
-**Live:** [OpenAPI docs](https://advanced-search-api-chet.onrender.com/docs) · [Repository](https://github.com/ROMEROLUIS15/advanced-search-api)
+**Status:** technical challenge completed; the live demo has been retired · [Repository](https://github.com/ROMEROLUIS15/advanced-search-api)
 
 ### Highlights
 
