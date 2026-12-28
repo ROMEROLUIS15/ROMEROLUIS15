@@ -41,6 +41,8 @@ Project Factory: backend of a B2B company-directory platform and of its admin pa
 
 Multi-tenant SaaS platform for service businesses, with AI-powered appointment management over WhatsApp messages, calls and voice.
 
+**Live:** [cronix-app.vercel.app](https://cronix-app.vercel.app) · [Repository](https://github.com/ROMEROLUIS15/cronix) · [Call agent repository](https://github.com/ROMEROLUIS15/voice-call-agent)
+
 ### Highlights
 
 - Built and operate the platform end-to-end: database architecture, backend services, AI systems, infrastructure, deployment, and monitoring. 450+ real appointments managed on the platform.
@@ -69,7 +71,7 @@ Bilingual assistant on my portfolio that answers questions about my work with ve
 ### Highlights
 
 - Built, without frameworks, an assistant that answers about my experience with verifiable sources: hybrid search (HNSW vector and full-text, fused with RRF), re-ranking, and abstention when there is no evidence.
-- With re-ranking, the correct result ranked first went from 62.5% to 97.5% across 40 evaluation questions.
+- With re-ranking, the correct result ranked first went from 67.5% to 97.5% across 40 evaluation questions.
 - It understands follow-up questions, switches provider if one fails, keeps traces in Langfuse and deletes questions after 90 days.
 
 **Stack:** TypeScript · Supabase · Edge Functions (Deno) · PostgreSQL · pgvector · Langfuse
@@ -101,13 +103,15 @@ Product and manufacturer discovery API: relevance ranking, faceted filtering, au
 
 Multi-tenant SaaS in production for a motorcycle workshop: work orders, per-branch inventory, quotes, motorcycle sales, and CRM.
 
+**Live:** [motos-max-cordialidad.pages.dev](https://motos-max-cordialidad.pages.dev) · [Repository](https://github.com/ROMEROLUIS15/motos-max-cordialidad)
+
 ### Highlights
 
 - Designed and shipped the platform as a monorepo: a NestJS API in hexagonal architecture (37 Prisma models) and a Next.js 15 / React 19 PWA. Work orders run on a state machine, quotes are versioned with client approval, and motorcycle sales include a payment plan, a PDF contract and a sales dashboard.
 - Built a multi-agent microservice in Python (FastAPI + LangGraph): one agent serves customers over WhatsApp, another assists the back office with session memory and custom tools, plus periodic reports and proactive low-stock alerts. The LLM model (Groq/DeepSeek) is configurable per environment, and the WhatsApp channel handles Meta's 24h window and surfaces send failures.
 - Secured service-to-service communication with short-lived JWTs (5-min TTL), encrypted sensitive fields, BullMQ/Redis queues, Cloudflare R2 storage, and a WebSocket gateway for real time.
 - Found and closed a privilege escalation in production (a read-only role could edit the workshop's billing configuration), fixed with per-role permissions pinned by a regression test, and re-keyed rate limiting by user identity instead of shared IP.
-- 400+ automated tests (Jest, Vitest, pytest + Playwright E2E) with strict typing (ruff + mypy) in CI; every change starts from a versioned spec (Spec-Driven Development).
+- 400+ automated tests (Jest, Vitest, pytest + Playwright E2E) with strict typing (ruff + mypy) in CI; the project and its large changes start from a versioned spec (Spec-Driven Development).
 
 **Stack:** TypeScript · NestJS · Prisma · Python · FastAPI · LangGraph · PostgreSQL · Neon · Next.js · React · Redis · BullMQ · Cloudflare R2 · DeepSeek · Groq · Docker
 
@@ -116,6 +120,8 @@ Multi-tenant SaaS in production for a motorcycle workshop: work orders, per-bran
 ## IBIME Connect
 
 Institutional platform for a public library network, replacing a legacy static website with a modern full-stack system and an AI assistant. I built it, the institution adopted it as its official platform, and appointed me to lead its software development.
+
+[Repository](https://github.com/ROMEROLUIS15/ibime-connect)
 
 ### Highlights
 
@@ -132,6 +138,8 @@ Institutional platform for a public library network, replacing a legacy static w
 ## Industrial CMMS
 
 Computerized Maintenance Management System for an industrial maintenance company, in daily use.
+
+**Live:** [hidrobombas-merida.vercel.app](https://hidrobombas-merida.vercel.app) · [Repository](https://github.com/ROMEROLUIS15/cmms-hidrobombas-merida)
 
 ### Highlights
 
