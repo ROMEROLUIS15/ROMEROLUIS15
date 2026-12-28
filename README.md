@@ -98,7 +98,7 @@ Bilingual assistant on my portfolio that answers questions about my work with ve
 
 ## Advanced Product Search API
 
-Product and manufacturer discovery API: relevance ranking, faceted filtering, autocomplete and query suggestions. **Public repository with live API docs — the technical challenge that got me hired.**
+Product and manufacturer discovery API: relevance ranking, faceted filtering, autocomplete and query suggestions. **Public repository — the technical challenge that got me hired.**
 
 **Status:** technical challenge completed; the live demo has been retired · [Repository](https://github.com/ROMEROLUIS15/advanced-search-api)
 
